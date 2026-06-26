@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Always On Focus Pro",
+  "version": "3.0",
+  "description": "Giả lập focus + mouse movement",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
